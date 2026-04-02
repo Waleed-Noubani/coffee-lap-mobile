@@ -7,26 +7,26 @@ public class DrinkDA {
     private List<Drink> drinks = new ArrayList<Drink>();
 
     public DrinkDA(){
-        drinks.add(new Drink("Americano", 12));
-        drinks.add(new Drink("Ice Coffee", 14));
-        drinks.add(new Drink("Tea", 8));
-        drinks.add(new Drink("Latte", 12));
-        drinks.add(new Drink("Hot Chocolate", 16));
-        drinks.add(new Drink("Americano", 12));
-        drinks.add(new Drink("Ice Coffee", 14));
-        drinks.add(new Drink("Tea", 8));
-        drinks.add(new Drink("Latte", 12));
-        drinks.add(new Drink("Hot Chocolate", 16));
-        drinks.add(new Drink("Americano", 12));
-        drinks.add(new Drink("Ice Coffee", 14));
-        drinks.add(new Drink("Tea", 8));
-        drinks.add(new Drink("Latte", 12));
-        drinks.add(new Drink("Hot Chocolate", 16));
-        drinks.add(new Drink("Americano", 12));
-        drinks.add(new Drink("Ice Coffee", 14));
-        drinks.add(new Drink("Tea", 8));
-        drinks.add(new Drink("Latte", 12));
-        drinks.add(new Drink("Hot Chocolate", 16));
+        drinks.add(new Drink("Americano", 12 , "hot"));
+        drinks.add(new Drink("Ice Coffee", 14 , "cold"));
+        drinks.add(new Drink("Tea", 8 , "cold"));
+        drinks.add(new Drink("Latte", 12 , "hot"));
+        drinks.add(new Drink("Hot Chocolate", 16 , "hot"));
+        drinks.add(new Drink("Americano", 12 , "hot"));
+        drinks.add(new Drink("Ice Coffee", 14 , "cold"));
+        drinks.add(new Drink("Tea", 8 , "cold"));
+        drinks.add(new Drink("Latte", 12 , "hot"));
+        drinks.add(new Drink("Hot Chocolate", 16 , "hot"));
+        drinks.add(new Drink("Americano", 12 , "hot"));
+        drinks.add(new Drink("Ice Coffee", 14 , "cold"));
+        drinks.add(new Drink("Tea", 8 , "cold"));
+        drinks.add(new Drink("Latte", 12 , "hot"));
+        drinks.add(new Drink("Hot Chocolate", 16 , "hot"));
+        drinks.add(new Drink("Americano", 12 , "hot"));
+        drinks.add(new Drink("Ice Coffee", 14 , "cold"));
+        drinks.add(new Drink("Tea", 8 , "cold"));
+        drinks.add(new Drink("Latte", 12 , "hot"));
+        drinks.add(new Drink("Hot Chocolate", 16 , "hot"));
 
     }
     public List<Drink> getDrinks(){

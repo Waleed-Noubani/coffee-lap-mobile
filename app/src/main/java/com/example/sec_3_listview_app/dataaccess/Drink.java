@@ -5,7 +5,8 @@ import androidx.annotation.NonNull;
 public class Drink {
     private String name;
     private double price;
-    public Drink(String name, double price) {
+    private String state ;
+    public Drink(String name, double price , String state) {
         this.name = name;
         this.price = price;
     }
@@ -26,9 +27,18 @@ public class Drink {
         this.name = name;
     }
 
+    public String getState() {
+        return state;
+    }
+
+    public void setState(String state) {
+        this.state = state;
+    }
+
     @NonNull
     @Override
     public String toString() {
-        return name + ", Price: " + price;
+
+        return name + ", Price: " + price + "State: " + state;
     }
 }
